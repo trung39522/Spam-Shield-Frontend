@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f4f8; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+  background: #ffffff; 
+  border-top: 6px solid #0033a0; 
+  border-radius: 12px;
+  padding: 50px 40px; 
+  width: 100%;
+  max-width: 550px; 
+  box-shadow: 0 10px 30px rgba(0, 51, 160, 0.1); 
+  text-align: center;
+  color: #333;
+  /* ĐẨY KHUNG LÊN TRÊN MỘT CHÚT THEO YÊU CẦU */
+  transform: translateY(-6vh); 
+}
+
+.haui-logo {
+  display: block;
+  height: 85px; 
+  width: auto;
+  margin: 0 auto 20px auto;
+}
+
+h2 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0033a0;
+}
+
+.subtitle {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  color: #666;
+}
+
+/* =========================================
+   PHÓNG TO MÃ LỚP VÀ NHÓM
+   ========================================= */
+.project-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Tăng khoảng cách giữa 2 ô */
+  margin-bottom: 40px; /* Đẩy xa nút bấm Google ra */
+}
+
+.class-code {
+  font-size: 16px; /* Chữ to hơn */
+  font-weight: 600;
+  color: #555;
+  background-color: #f0f4f8;
+  padding: 10px 20px; /* Kéo giãn hộp to ra */
+  border-radius: 8px;
+  border: 1px solid #e1e5eb;
+}
+
+.group-name {
+  font-size: 20px; /* To hẳn lên 20px cho nổi bật */
+  font-weight: 900; 
+  color: #002277; 
+  background: linear-gradient(135deg, #ffeaa7, #ffcc00); 
+  padding: 12px 30px; /* Kéo hộp to ra cân với Mã lớp */
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(255, 204, 0, 0.6); 
+  letter-spacing: 1px; 
+  text-transform: uppercase;
+}
+
+/* =========================================
+   NÚT ĐĂNG NHẬP MỘT CHẠM (SSO)
+   ========================================= */
+.sso-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #374151;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.sso-btn:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #0033a0;
+  box-shadow: 0 4px 12px rgba(0, 51, 160, 0.1);
+  transform: translateY(-2px);
+}
+
+.sso-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================
+   TRANG TRÍ FOOTER (Dưới cùng màn hình)
+   ========================================= */
+.login-footer {
+  position: absolute;
+  bottom: 30px;
+  text-align: center;
+  width: 100%;
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+}
